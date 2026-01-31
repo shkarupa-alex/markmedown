@@ -1,0 +1,3 @@
+[submodule "vendor/html-to-markdown"]
+	path = vendor/html-to-markdown
+	url = https://github.com/kreuzberg-dev/html-to-markdown.git
